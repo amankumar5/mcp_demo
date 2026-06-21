@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Python Virtual Environment
+.venv/
+backend/.venv/
+__pycache__/
+backend/__pycache__/
+*.pyc
+
+# Local environment files (contains secrets!)
+.env
+backend/.env
+
+# Build outputs
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
